@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>メモ帳アプリ</title>
+   
+</head>
+<body>
+    <div class="container">
+        <!-- サイドバー -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h1>📝 メモ帳</h1>
+                <button class="new-memo-btn">+ 新規メモ</button>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" placeholder="🔍 メモを検索...">
+            </div>
+            
+            <div class="memo-list">
+                <div class="memo-item active">
+                    <div class="memo-title">買い物リスト</div>
+                    <div class="memo-preview">牛乳、卵、パン、野菜...</div>
+                    <div class="memo-date">2026/01/29 14:30</div>
+                </div>
+        
+            </div>
+        </div>
+        
+        <!-- メインエリア -->
+        <div class="main-area">
+            <div class="editor-header">
+                <input type="text" placeholder="タイトルを入力..." value="買い物リスト">
+                <div class="editor-actions">
+                    <button class="action-btn save-btn">💾 保存</button>
+                    <button class="action-btn delete-btn">🗑️ 削除</button>
+                </div>
+            </div>
+            
+            <div class="editor-content">
+                <textarea placeholder="ここにメモを入力...">牛乳
+卵
+パン
+野菜（トマト、レタス、きゅうり）
+果物（りんご、バナナ）
+
+その他：
+- シャンプー
+- ティッシュ
+- 洗剤</textarea>
+            </div>
+        </div>
+    </div>
+    <div id="toast"></div>
+    <script src="script.js" defer></script>
+</body>
+</html>
